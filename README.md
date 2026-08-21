@@ -1,6 +1,6 @@
 # REVANU — Engineering Case Study
 
-**A multi-agent B2B sales-automation platform, built and operated solo.**
+**A multi-agent B2B sales-automation platform — all engineering built and operated by one person.**
 Live at [revanu-ai.com](https://revanu-ai.com). The production codebase is private (it contains
 client data and operational configuration); this repository is the engineering write-up.
 
@@ -89,4 +89,4 @@ Running it in production meant owning the full DevOps story on a Linux VPS:
 ---
 
 *Tauqeer Ahmed Shaikh · Frankfurt am Main ·
-[LinkedIn](https://www.linkedin.com/in/tauqeer-shaikh-56a8b9183) · tauqirsk2101@gmail.com*
+[LinkedIn](https://www.linkedin.com/in/tauqeer-shaikh) · tauqirsk2101@gmail.com*
