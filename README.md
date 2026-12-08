@@ -1,7 +1,7 @@
 # REVANU — Engineering Case Study
 
 **A multi-agent B2B sales-automation platform — all engineering built and operated by one person.**
-Live at [revanu-ai.com](https://revanu-ai.com). The production codebase is private (it contains
+Live at [revanuai.com](https://revanuai.com). The production codebase is private (it contains
 client data and operational configuration); this repository is the engineering write-up.
 
 > **TL;DR:** ~630 Python modules, ~1,500 automated tests, 9 specialized AI agents behind one gated
